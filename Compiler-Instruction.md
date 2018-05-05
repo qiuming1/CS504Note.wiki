@@ -1,4 +1,4 @@
-Welcome to the CS504Note wiki!
+### Compiler Instruction
 
 * Arithmetic(Byte)
 * Selection(if, else, swith)
@@ -7,9 +7,9 @@ Welcome to the CS504Note wiki!
 * methods/functions(objects)
 
 
-***
-Java-data
-4 Integer
-2 decimal
-1 char
-1 boolean
+
+### Java-data
+    4 Integer
+    2 decimal
+    1 char
+    1 boolean
