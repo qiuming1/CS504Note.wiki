@@ -26,9 +26,32 @@
 
 ### Linear search O(n)
 ![linear](https://www.tutorialspoint.com/data_structures_algorithms/images/linear_search.gif)
+
+
      for(int i =0; i< data.length;i++){
              if(data[i] ==key) 
                 return i;
        }
+
+### Binary Search O(log n)
+    1. search on a sorted array 
+    2. take the mid point & keep going left or right depending on where value is;
+![binary](http://img.sparknotes.com/figures/3/33e4d2ca532ccbaba5e768cc575fbcde/binarray0.gif)
+
+    int low =0;
+    int high = size -1;
+    while(high >= low){
+        int middle = (low + high)/2;
+        if (data[middle] == key)
+               return true;
+        else if(data[middle] < key)
+               low = middle +1;
+        else
+               high =middle -1;
+         }
+
+
+
+
 
 
