@@ -42,7 +42,7 @@
     - data structure
     - First in Last out (FILO)
     - similar to trays in a cafeteria
-    - method : push, pop peek(peak at next element)
+    - method: push, pop peek(peak at next element)
 **Map**
   
     - Object that maps to a key-value pair
@@ -51,6 +51,7 @@
 **SortedSet** -> maintains it's elements in ascending order
 
 **SortedMap** -> a map contains keys sorted in ascending order
+
     LinkedHashMap 保留输入原有顺序
     HashMap 无规则
     TreeMap 有顺序
